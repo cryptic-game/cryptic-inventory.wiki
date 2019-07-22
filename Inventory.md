@@ -3,11 +3,10 @@
 
 ### *Inventory*
 #### Explanation of dict keys:
-1. **name** is the name of the item
-2. **owner** is the user uuid of the owner of the item
-3. **user** same as *owner*
-4. **service** is the name of the associated microservice
-5. **uuid** is the unique identifier of the item
+1. **item_uuid** is the unique identifier of the item
+2. **item_name** is the name of the item
+3. **owner** is the user uuid of the owner of the item
+4. **related_ms** is the name of the related microservice
 
 #### User Endpoints:
 * Endpoint **['inventory', 'list']** is to list the inventory:
@@ -36,9 +35,9 @@
     ***Input:***
 
         {
-            "user": "1de69264-57ad-4161-9cf9-33ac6932d263",
-            "name": "ATX",
-            "service": "device"
+            "owner": "1de69264-57ad-4161-9cf9-33ac6932d263",
+            "item_name": "ATX",
+            "related_ms": "device"
         }
 
     ***Returns:***
@@ -60,7 +59,7 @@
 
         {
             "owner": "1de69264-57ad-4161-9cf9-33ac6932d263",
-            "name": "ATX"
+            "item_name": "ATX"
         }
 
     ***Returns:***
@@ -75,7 +74,7 @@
     ***Input:***
 
         {
-            "user": "1de69264-57ad-4161-9cf9-33ac6932d263"
+            "owner": "1de69264-57ad-4161-9cf9-33ac6932d263"
         }
 
     ***Returns:***
@@ -97,7 +96,7 @@
     ***Input:***
 
         {
-            "uuid": "29f308e0-1d9d-4585-b68f-39328a025e0a"
+            "item_uuid": "29f308e0-1d9d-4585-b68f-39328a025e0a"
         }
 
     ***Returns:***
@@ -115,8 +114,8 @@
     ***Input:***
 
         {
-            "user": "1de69264-57ad-4161-9cf9-33ac6932d263",
-            "name": "ATX"
+            "owner": "1de69264-57ad-4161-9cf9-33ac6932d263",
+            "item_name": "ATX"
         }
 
     ***Returns:***
