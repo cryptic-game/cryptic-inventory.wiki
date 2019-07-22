@@ -15,6 +15,6 @@
 
 1.2.) [*Inventory Microservice Endpoints*]()
 
-2.) **Shop**
+2.) [**Shop**](https://github.com/cryptic-game/cryptic-inventory/wiki/Shop)
 
-2.1.) [*Shop User Endpoints*]()
+2.1.) [*Shop User Endpoints*](https://github.com/cryptic-game/cryptic-inventory/wiki/Shop#user-endpoints)
