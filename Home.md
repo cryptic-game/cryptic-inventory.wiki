@@ -8,13 +8,8 @@
 3. **service** is the name of the related microservice which normaly provides functionality for this item.
 
 ## Contents
-
-1.) **Inventory**
-
-1.1.) [*Inventory User Endpoints*](https://github.com/cryptic-game/cryptic-inventory/wiki/Inventory-User-Endpoints)
-
-1.2.) [*Inventory Microservice Endpoints*]()
-
-2.) [**Shop**](https://github.com/cryptic-game/cryptic-inventory/wiki/Shop)
-
-2.1.) [*Shop User Endpoints*](https://github.com/cryptic-game/cryptic-inventory/wiki/Shop#user-endpoints)
+1. **Inventory**
+    1. [*Inventory User Endpoints*](https://github.com/cryptic-game/cryptic-inventory/wiki/Inventory-User-Endpoints)
+    2. [*Inventory Microservice Endpoints*]()
+2. [**Shop**](https://github.com/cryptic-game/cryptic-inventory/wiki/Shop)
+    1. [*Shop User Endpoints*](https://github.com/cryptic-game/cryptic-inventory/wiki/Shop#user-endpoints)
