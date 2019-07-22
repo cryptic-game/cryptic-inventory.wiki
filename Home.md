@@ -9,12 +9,12 @@
 
 ## Contents
 
-1.) **User Endpoints**
+1.) **Inventory**
 
-1.1.) [*Inventory*]()
+1.1.) [*Inventory User Endpoints*]()
 
-1.2.) [*Shop*]()
+1.2.) [*Inventory Microservice Endpoints*]()
 
-2.) **Microservice Endpoints**
+2.) **Shop**
 
-2.1.) [*Inventory*]()
+2.1.) [*Shop User Endpoints*]()
