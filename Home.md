@@ -1,0 +1,20 @@
+# cryptic-inventory
+#### Python Microservice for the community project Cryptic
+
+### *Inventory*
+#### Explanation of dict keys:
+1. **user** is the unique identifier for a user account in the game.
+2. **name** is the name of the item see the gamedesign [config](https://github.com/cryptic-game/cryptic-inventory/blob/experimental/app/vars.py)
+3. **service** is the name of the related microservice which normaly provides functionality for this item.
+
+#### Contents:
+
+1.) **User Endpoints**
+
+1.1.) [*Inventory*]()
+
+1.2.) [*Shop*]()
+
+2.) **Microservice Endpoints**
+
+2.1.) [*Inventory*]()
