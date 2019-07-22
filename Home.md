@@ -11,7 +11,7 @@
 
 1.) **Inventory**
 
-1.1.) [*Inventory User Endpoints*]()
+1.1.) [*Inventory User Endpoints*](https://github.com/cryptic-game/cryptic-inventory/wiki/Inventory-User-Endpoints)
 
 1.2.) [*Inventory Microservice Endpoints*]()
 
