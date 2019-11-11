@@ -149,9 +149,11 @@ Responses:
 - Success:
 ```json
 {
-  "products": [
-    "<Name of the product [string]>"
-  ]
+  "products": [{
+    "name": "<Name of the product [string]>",
+    "price": "<Price of the product [number]>",
+    "related_ms": "<Microservice related to the product [string]>"
+  }]
 }
 ```
 
