@@ -152,7 +152,8 @@ Responses:
   "products": [{
     "name": "<Name of the product [string]>",
     "price": "<Price of the product [number]>",
-    "related_ms": "<Microservice related to the product [string]>"
+    "related_ms": "<Microservice related to the product [string]>",
+    "category": "<Category of the product [string]"
   }]
 }
 ```
@@ -168,7 +169,8 @@ Responses:
 {
   "name": "<Name of the product [string]>",
   "price": "<Price of the product [number]>",
-  "related_ms": "<Microservice related to the product [string]>"
+  "related_ms": "<Microservice related to the product [string]>",
+  "category": "<Category of the product [string]"
 }
 ```
 - The product does not exist in the shop:
