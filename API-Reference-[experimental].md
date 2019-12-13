@@ -181,7 +181,7 @@ Responses:
 ## /shop/buy
 ### Buy an item in the shop
 Required parameters:
-- `product`: Name of the product [*string*]
+- `products`: List of product names [*list of strings*]
 - `wallet_uuid`: UUID of the wallet used for payment [*string*, UUID]
 - `key`: Secure key of the wallet [*string*, 10 digit hexadecimal key]
 
@@ -189,13 +189,15 @@ Responses:
 - Success:
 ```json
 {
-  "element_uuid": "<UUID of the item [string, UUID]>",
-  "element_name": "<Name of the item [string]>",
-  "related_ms": "<Microservice related to the item [string]>",
-  "owner": "<UUID of the owner of the item [string, UUID]>"
+  "bought_products": [{
+    "element_uuid": "<UUID of the item [string, UUID]>",
+    "element_name": "<Name of the item [string]>",
+    "related_ms": "<Microservice related to the item [string]>",
+    "owner": "<UUID of the owner of the item [string, UUID]>"
+  }]
 }
 ```
-- The product does not exist in the shop:
+- One of the products does not exist in the shop:
 ```json
 {"error": "item_not_found"}
 ```
