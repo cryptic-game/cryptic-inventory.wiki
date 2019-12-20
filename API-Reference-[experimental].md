@@ -181,7 +181,7 @@ Responses:
 ## /shop/buy
 ### Buy an item in the shop
 Required parameters:
-- `products`: List of product names [*list of strings*]
+- `products`: Map with product names as keys and amount as values [*map of string->integer*]
 - `wallet_uuid`: UUID of the wallet used for payment [*string*, UUID]
 - `key`: Secure key of the wallet [*string*, 10 digit hexadecimal key]
 
