@@ -149,12 +149,27 @@ Responses:
 - Success:
 ```json
 {
-  "products": [{
-    "name": "<Name of the product [string]>",
-    "price": "<Price of the product [number]>",
-    "related_ms": "<Microservice related to the product [string]>",
-    "category": "<Category of the product [string]>"
-  }]
+  "categories": {
+    "<Name of the category [string]>": {
+      "items": {
+        "<Name of the product [string]>": {
+          "price": "<Price of the product [number]>",
+          "related_ms": "<Microservice related to the product [string]>"
+        }
+      },
+      "categories": {
+        "<Name of the subcategory [string]>": {
+          "items": {
+            "<Name of the product [string]>": {
+              "price": "<Price of the product [number]>",
+              "related_ms": "<Microservice related to the product [string]>"
+            }
+          },
+          "categories": {}
+        }
+      }
+    }
+  }
 }
 ```
 
