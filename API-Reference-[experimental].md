@@ -151,6 +151,7 @@ Responses:
 {
   "categories": {
     "<Name of the category [string]>": {
+      "index": "<index of category [integer, zero based]>",
       "items": {
         "<Name of the product [string]>": {
           "price": "<Price of the product [number]>",
@@ -159,6 +160,7 @@ Responses:
       },
       "categories": {
         "<Name of the subcategory [string]>": {
+          "index": "<index of category [integer, zero based]>",
           "items": {
             "<Name of the product [string]>": {
               "price": "<Price of the product [number]>",
