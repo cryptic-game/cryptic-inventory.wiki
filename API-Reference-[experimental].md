@@ -112,6 +112,21 @@ Responses:
 }
 ```
 
+## /inventory/summary _[MS]_
+### Returns the names of the items of a user as a dict
+Required parameters:
+- `owner`: UUID of the user [*string*, UUID]
+
+Responses:
+- Success:
+```json
+{
+  "elements": {
+    "<Name of the item [string]>": "<Number of elements with this name [number]"
+  }
+}
+```
+
 ## /inventory/delete_by_name _[MS]_
 ### Remove an item from the inventory of a user by its name
 Required parameters:
